@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NafasLari UNDIP — Mode Lari Aktif</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DBE1FF',
+        'on-primary-container': '#00174B',
+        'fresh': '#10B981',
+        'on-fresh': '#022C22',
+        'fresh-container': '#ECFDF5',
+        'on-fresh-container': '#065F46',
+        'caution': '#F59E0B',
+        'on-caution': '#451A03',
+        'caution-container': '#FFFBEB',
+        'on-caution-container': '#92400E',
+        'warning': '#EF4444',
+        'on-warning': '#3C0909',
+        'warning-container': '#FEF2F2',
+        'on-warning-container': '#991B1B',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#F1F5F9',
+        'light-on-surface-variant': '#475569',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#1E293B',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#0F172A',
+        'dark-fresh': '#34D399',
+        'dark-on-fresh': '#022C22',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'card-gap': '12px',
+        'page-margin': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'caption': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-score': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-score-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'caption': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-metric': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'chip-toggle': '120ms',
+        'sheet-expand': '250ms',
+      },
+      transitionDelay: {
+        'chip-toggle': '0ms',
+        'sheet-expand': '0ms',
+      },
+      transitionTimingFunction: {
+        'chip-toggle': 'ease-out',
+        'sheet-expand': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-dark-background flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top PWA Install Banner -->
+    <aside id="pwa-banner" aria-label="Pasang Aplikasi PWA" class="bg-dark-surface-variant border-b border-outline-variant px-page-margin py-card-gap flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined" aria-hidden="true">install_mobile</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">Install Aplikasi ke Layar Utama</span>
+          <span data-design-text-token="caption" class="font-caption text-caption text-dark-on-surface-variant">Akses cepat &amp; hemat baterai saat lari</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <button type="button" class="px-card-gap py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">
+          <span data-design-text-token="label-sm">Pasang</span>
+        </button>
+        <button type="button" aria-label="Tutup banner pasang aplikasi" onclick="document.getElementById(&#39;pwa-banner&#39;).style.display=&#39;none&#39;" class="p-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Outdoor Active Run Interface -->
+    <main class="flex-1 p-page-margin flex flex-col justify-between gap-card-gap">
+
+      <!-- Live Air Zone Status -->
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-sm px-card-gap py-gutter-sm rounded-full bg-fresh-container text-on-fresh-container font-label text-label-sm">
+          <span class="w-2.5 h-2.5 rounded-full bg-fresh" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm">Kamu berada di Zona Udara Segar</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">GPS Aktif</span>
+      </div>
+
+      <!-- High-Contrast Dark Map Strip -->
+      <section class="relative h-52 rounded-lg bg-dark-surface border border-dark-surface-variant overflow-hidden">
+        <svg viewBox="0 0 358 208" class="w-full h-full block" aria-label="Navigasi lari aktif">
+          <rect width="358" height="208" fill="#0F172A"></rect>
+          <path d="M24 104 L334 104" stroke="#1E293B" stroke-width="10"></path>
+          <path d="M120 16 L120 192" stroke="#1E293B" stroke-width="8"></path>
+          <path d="M260 16 L260 192" stroke="#1E293B" stroke-width="8"></path>
+
+          <!-- Completed Route -->
+          <path d="M56 164 L56 70 Q56 54 74 54 L185 54" fill="none" stroke="#34D399" stroke-width="6" stroke-linecap="round"></path>
+          <!-- Remaining Route -->
+          <path d="M185 54 L286 54 Q302 54 302 70 L302 154" fill="none" stroke="#2563EB" stroke-width="6" stroke-linecap="round" stroke-dasharray="8 6"></path>
+
+          <!-- Runner Live Position -->
+          <circle cx="185" cy="54" r="14" fill="#60A5FA" opacity="0.28"></circle>
+          <circle cx="185" cy="54" r="8" fill="#60A5FA" stroke="#FFFFFF" stroke-width="3"></circle>
+
+          <!-- Finish Pin -->
+          <circle cx="302" cy="154" r="11" fill="#10B981" stroke="#FFFFFF" stroke-width="2.5"></circle>
+          <text x="302" y="158" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="800">F</text>
+        </svg>
+
+        <!-- Turn Cue Overlay -->
+        <div class="absolute bottom-card-gap inset-x-card-gap bg-dark-surface-variant rounded-md px-card-gap py-gutter-sm flex items-center gap-gutter-sm shadow-md">
+          <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">turn_right</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface tabular-nums">200 m lagi belok kanan menuju Taman RSND</span>
+        </div>
+      </section>
+
+      <!-- Hero Distance Covered -->
+      <section class="bg-dark-surface rounded-lg border border-dark-surface-variant p-page-margin flex flex-col gap-card-gap">
+        <div class="flex items-baseline justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Jarak Ditempuh</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">Target 5.0 km</span>
+        </div>
+        <div class="flex items-baseline gap-gutter-sm">
+          <span data-design-text-token="display-score" class="font-display text-display-score text-dark-on-surface tabular-nums">2.45</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface-variant">km</span>
+        </div>
+        <div class="w-full h-3 rounded-full bg-dark-surface-variant overflow-hidden">
+          <div class="h-full w-[49%] rounded-full bg-dark-fresh"></div>
+        </div>
+
+        <!-- 3-Column Live Metrics -->
+        <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-sm border-t border-dark-surface-variant">
+          <div class="flex flex-col">
+            <span data-design-text-token="caption" class="font-caption text-caption text-dark-on-surface-variant">Waktu</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface tabular-nums">15:56</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="caption" class="font-caption text-caption text-dark-on-surface-variant">Pace</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface tabular-nums">6:30 /km</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="caption" class="font-caption text-caption text-dark-on-surface-variant">Suhu</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-fresh tabular-nums">29°C</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Thumb-Friendly Outdoor Controls -->
+      <footer class="grid grid-cols-2 gap-card-gap pt-gutter-xs">
+        <button data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-page-margin py-page-margin rounded-md bg-dark-surface-variant text-dark-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined" aria-hidden="true">pause</span>
+          <span data-design-text-token="label-lg">Jeda</span>
+        </button>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-page-margin py-page-margin rounded-md bg-primary text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined" aria-hidden="true">flag</span>
+          <span data-design-text-token="label-lg">Selesai</span>
+        </button>
+      </footer>
+
+    </main>
+
+  </div>
+
+
+</body></html>

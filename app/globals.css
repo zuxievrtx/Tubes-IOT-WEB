@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+/* NafasLari UNDIP design tokens (docs/stitch_nafaslari_undip_pwa_design_system). */
+@theme {
+  --color-primary: #2563eb;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #dbe1ff;
+  --color-on-primary-container: #00174b;
+  --color-fresh: #10b981;
+  --color-on-fresh: #022c22;
+  --color-fresh-container: #ecfdf5;
+  --color-on-fresh-container: #065f46;
+  --color-caution: #f59e0b;
+  --color-on-caution: #451a03;
+  --color-caution-container: #fffbeb;
+  --color-on-caution-container: #92400e;
+  --color-warning: #ef4444;
+  --color-on-warning: #3c0909;
+  --color-warning-container: #fef2f2;
+  --color-on-warning-container: #991b1b;
+  --color-outline: #cbd5e1;
+  --color-outline-variant: #e2e8f0;
+
+  --color-light-background: #f8fafc;
+  --color-light-on-background: #0f172a;
+  --color-light-surface: #ffffff;
+  --color-light-on-surface: #0f172a;
+  --color-light-surface-variant: #f1f5f9;
+  --color-light-on-surface-variant: #475569;
+
+  --color-dark-background: #0b1120;
+  --color-dark-on-background: #f8fafc;
+  --color-dark-surface: #0f172a;
+  --color-dark-on-surface: #f8fafc;
+  --color-dark-surface-variant: #1e293b;
+  --color-dark-on-surface-variant: #cbd5e1;
+  --color-dark-primary: #60a5fa;
+  --color-dark-on-primary: #0f172a;
+  --color-dark-fresh: #34d399;
+  --color-dark-on-fresh: #022c22;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-card-gap: 12px;
+  --spacing-page-margin: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --text-display-score: 36px;
+  --text-display-score--line-height: 40px;
+  --text-display-score--letter-spacing: -0.5px;
+  --text-display-score--font-weight: 800;
+  --text-display-score-mobile: 28px;
+  --text-display-score-mobile--line-height: 32px;
+  --text-display-score-mobile--letter-spacing: -0.5px;
+  --text-display-score-mobile--font-weight: 800;
+  --text-headline-lg: 22px;
+  --text-headline-lg--line-height: 28px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--font-weight: 700;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--font-weight: 400;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--font-weight: 600;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.1px;
+  --text-label-sm--font-weight: 600;
+  --text-caption: 11px;
+  --text-caption--line-height: 14px;
+  --text-caption--letter-spacing: 0.2px;
+  --text-caption--font-weight: 500;
+  --text-mono-metric: 13px;
+  --text-mono-metric--line-height: 18px;
+  --text-mono-metric--font-weight: 500;
+
+  --ease-sheet: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-redhat-mono), ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-200 font-sans text-light-on-background antialiased;
+}
+
+.text-mono-metric {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+@layer components {
+/* Material Symbols: fixed box so the ligature name never flashes as text. */
+.icon {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  width: 1em;
+  height: 1em;
+  overflow: hidden;
+  display: inline-block;
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+}
+.icon-fill {
+  font-variation-settings: "FILL" 1;
+}
+}
+
+/* Leaflet markers */
+.leaflet-container {
+  font: inherit;
+  background: var(--color-light-surface-variant);
+}
+.map-dark.leaflet-container {
+  background: var(--color-dark-surface);
+}
+/* Muted light basemap (Positron-like) and high-contrast dark basemap from standard OSM tiles. */
+.map-light .leaflet-tile-pane {
+  filter: grayscale(0.85) brightness(1.05) contrast(0.9);
+}
+.map-dark .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) grayscale(0.7) brightness(0.75) contrast(0.95);
+}
+.pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  color: #fff;
+  font-weight: 800;
+  font-size: 11px;
+  border: 3px solid #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.35);
+}
+.pin-s {
+  background: var(--color-primary);
+}
+.pin-f {
+  background: var(--color-fresh);
+}
+.pin-hot {
+  background: var(--color-warning);
+  width: 22px;
+  height: 22px;
+  border-width: 2.5px;
+  font-size: 12px;
+}
+.pin-user {
+  width: 18px;
+  height: 18px;
+  background: var(--color-dark-primary);
+  box-shadow: 0 0 0 6px rgb(96 165 250 / 0.35);
+}
+.tip-warning.leaflet-tooltip {
+  background: var(--color-warning-container);
+  color: var(--color-on-warning-container);
+  border: 1px solid var(--color-warning);
+  border-radius: var(--radius-md);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 14px;
+  padding: 4px 8px;
+  white-space: normal;
+  width: 160px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+.tip-warning.leaflet-tooltip-right::before {
+  border-right-color: var(--color-warning);
+}
+
+/* Legacy analyst dashboard (/analis) */
+.hotspot-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: #b91c1c;
+  color: #fff;
+  font-weight: 800;
+  font-size: 14px;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.4);
+}
+.route-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #1e3a8a;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.4);
+}
